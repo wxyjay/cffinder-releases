@@ -3,31 +3,31 @@
   "version": "0.1.7",
   "channel": "debug",
   "tag": "agent-go-debug-v0.1.7",
-  "commit": "caf12123adef59cb4701b5d6d7bb9d5d40fa6a03",
+  "commit": "051656cb1f98e3e206121526bf9ef2e0e89a84d9",
   "assets": [
     {
       "name": "cf-finder-agent-0.1.7-linux-aarch64.tar.gz",
-      "sha256": "410628068ed242ee1609c08710bf227c4248cac971d3895bc2206fbd9fac3ce2"
+      "sha256": "07462e2869bc6edb2a5be86c0d8a723024c857aad4925174657e11543a10fc19"
     },
     {
       "name": "cf-finder-agent-0.1.7-linux-alpine-aarch64.tar.gz",
-      "sha256": "a4c3e9e90e494827b933f8ee6d23cd66f72f50a383b8ed5c3ee3dbd440f74c8e"
+      "sha256": "68f4f6c322e3426d732b9c305dcab62f96ffbab329b8e9d8fbae5080149eb81a"
     },
     {
       "name": "cf-finder-agent-0.1.7-linux-alpine-amd64.tar.gz",
-      "sha256": "b2bc5d6565101ecec69fdc255f91469f6acee392fe884cc58ad23cb5934bb484"
+      "sha256": "431caad84a99ce789eccef72da7916ee06ac2d890faf1997c3f12231fda88397"
     },
     {
       "name": "cf-finder-agent-0.1.7-linux-amd64.tar.gz",
-      "sha256": "0ee63568932f2ffb0f0af42b9d02e5dc75891c34608b2e63ef644368dd36f081"
+      "sha256": "0969bebd2599cbc5dff498c6ca27ee05d676dd836e556c195b23d0b6e28fd599"
     },
     {
       "name": "cf-finder-agent-0.1.7-linux-armv7.tar.gz",
-      "sha256": "391141307d86c1eadddf2fab1b79691294e206923683be3dbb3c2c0325972801"
+      "sha256": "e814dc5c6b9a74f99b6a9602432557eeb76c365a9cd24ce890c628f0ad4425ba"
     },
     {
       "name": "cf-finder-agent-0.1.7.sha256",
-      "sha256": "aa6be05c49832a967dba457b86dd664cc320759bf41ee9e298a8e11cbe058ba6"
+      "sha256": "ba1a339f036bf2e148b12506e6d7e67b48651f9fb51a242af3c5e8c8ff2595f6"
     }
   ]
 }
