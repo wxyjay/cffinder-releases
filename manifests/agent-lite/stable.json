@@ -1,9 +1,9 @@
 {
   "project": "agent-lite",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "channel": "stable",
-  "tag": "agent-lite-v0.1.0",
-  "commit": "d8488874aeabb6b2ed99eaab73ee079a0aaf18a3",
+  "tag": "agent-lite-v0.1.1",
+  "commit": "df840f8b5679da812db6aa97e404bc45e7d64a3d",
   "image": "ghcr.io/wxyjay/cffinder-agent-lite",
   "imageTag": "stable",
   "installer": {
@@ -12,20 +12,20 @@
   },
   "assets": [
     {
-      "name": "cf-finder-agent-lite-0.1.0-linux-aarch64.tar.gz",
-      "sha256": "d6e2136b2c79d90a9a8638baf755c58660d9cd0172bffacfc76c825bad1fecf3"
+      "name": "cf-finder-agent-lite-0.1.1-linux-aarch64.tar.gz",
+      "sha256": "cbcdaab04d9a402c719fcd7911d5a6bd87db8bb2a7338bb46d3be646addbf349"
     },
     {
-      "name": "cf-finder-agent-lite-0.1.0-linux-amd64.tar.gz",
-      "sha256": "88d5ade151896e2e91d706a2ff911e69ddcc302f2293c729306f2829bbe4cedf"
+      "name": "cf-finder-agent-lite-0.1.1-linux-amd64.tar.gz",
+      "sha256": "9f9f5870f20b8efc307a87a459fa4d8ea9944e7afcefc7d2c35ef213399fc2b8"
     },
     {
-      "name": "cf-finder-agent-lite-0.1.0-linux-armv7.tar.gz",
-      "sha256": "25a41b3d4c0cffde63b356c271bf3454f9e8963db487d9bc75eb0a5b39fd6c8f"
+      "name": "cf-finder-agent-lite-0.1.1-linux-armv7.tar.gz",
+      "sha256": "7e888e557063b101e0da24ea640d8ea5a91c76691a3af924f8fb5e2540eab664"
     },
     {
-      "name": "cf-finder-agent-lite-0.1.0.sha256",
-      "sha256": "e33fd18ced4f2a074cadb59b07cb9ca45652e1feb175af5552b9d526fb517510"
+      "name": "cf-finder-agent-lite-0.1.1.sha256",
+      "sha256": "64e642fde6172e9f567a717e634ea77013aa6d3bb8f10bc28b0838c569db8f61"
     }
   ]
 }
