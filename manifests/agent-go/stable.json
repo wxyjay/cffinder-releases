@@ -1,33 +1,33 @@
 {
   "project": "agent-go",
-  "version": "0.1.7",
+  "version": "0.1.8",
   "channel": "stable",
-  "tag": "agent-go-v0.1.7",
-  "commit": "b3b8f263983d162303d69c608eda80ee1d8e763f",
+  "tag": "agent-go-v0.1.8",
+  "commit": "910b00c1409661fe5c9f13ed134a24abe13ad5fc",
   "assets": [
     {
-      "name": "cf-finder-agent-0.1.7-linux-aarch64.tar.gz",
-      "sha256": "5d195b0f0306c3d515c783f4ca09b6f21290de8665e1a044c855cc523715b08d"
+      "name": "cf-finder-agent-0.1.8-linux-aarch64.tar.gz",
+      "sha256": "0f2899530c345af087f31f3c49cc56c141de7accb752b31ea6137c1fa005459f"
     },
     {
-      "name": "cf-finder-agent-0.1.7-linux-alpine-aarch64.tar.gz",
-      "sha256": "c66a5c1ee59c35add7243749e266889a67eb367d86fe21174ef0e134d16403ce"
+      "name": "cf-finder-agent-0.1.8-linux-alpine-aarch64.tar.gz",
+      "sha256": "436a56767bd169d238ca1f3fbd09adf69b1ec676f190e1cdb0069273641d12f2"
     },
     {
-      "name": "cf-finder-agent-0.1.7-linux-alpine-amd64.tar.gz",
-      "sha256": "bee0ea27f42ce29fa5cd61cb4d6de4273d6583db8dac8e8162be5a5d8bebd352"
+      "name": "cf-finder-agent-0.1.8-linux-alpine-amd64.tar.gz",
+      "sha256": "676b31a32d5b2b18d26f59724c602789002eb4cf30aa86e262f1c53681af62c0"
     },
     {
-      "name": "cf-finder-agent-0.1.7-linux-amd64.tar.gz",
-      "sha256": "ff40dbb2d23bb7f41fe538a16c9d2301498594567eca29c24e7578993025d8ea"
+      "name": "cf-finder-agent-0.1.8-linux-amd64.tar.gz",
+      "sha256": "d5a57e54570ce036e9d4c51107c76dc1e682de3cf24d84be3b5e77cc3c5ea750"
     },
     {
-      "name": "cf-finder-agent-0.1.7-linux-armv7.tar.gz",
-      "sha256": "ed7c1576688bb1bb884cac58c27085646282a296dc16380cec5b936187134bc8"
+      "name": "cf-finder-agent-0.1.8-linux-armv7.tar.gz",
+      "sha256": "e5a61308044bc0e6e76bbc3ef0aba7066e8b411fdffb2ac0fd6c93836068c117"
     },
     {
-      "name": "cf-finder-agent-0.1.7.sha256",
-      "sha256": "9a66bea81566bf3bf739ba17432752f2c2a147e12412559c24c94027f65e8412"
+      "name": "cf-finder-agent-0.1.8.sha256",
+      "sha256": "971208ce54280a32c878be52db46ba34dc30de04f8ee8c410ba92c2bd627e081"
     }
   ]
 }
