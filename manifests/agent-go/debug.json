@@ -7,27 +7,27 @@
   "assets": [
     {
       "name": "cf-finder-agent-0.1.7-linux-aarch64.tar.gz",
-      "sha256": "10ca95e3ad6b9c5daab1bf5a5229ec8d17d33fad347ca39090de63f046f1e1c0"
+      "sha256": "7417cd1634516d100b3f8a4ad76afb1cfbc74aab33287c59e4e923ad9e69e45f"
     },
     {
       "name": "cf-finder-agent-0.1.7-linux-alpine-aarch64.tar.gz",
-      "sha256": "783dc8794d0244db0761ff754791a43e6f9ef2a1fd0e8e848dc41a38ec6e114c"
+      "sha256": "53119c355c688535e4ef487e90664ce3b1806fde54b7d0bbf0ef2facb8328931"
     },
     {
       "name": "cf-finder-agent-0.1.7-linux-alpine-amd64.tar.gz",
-      "sha256": "45298e23c329bbc793f3dce32385c117fd1a8f96fae88bdace7dbbab0772c3ec"
+      "sha256": "aa6e219afc4c3be753145a75889e80be8c4867700c3fb53c033e109eeacbcaac"
     },
     {
       "name": "cf-finder-agent-0.1.7-linux-amd64.tar.gz",
-      "sha256": "4fa7b6f029917686f709657d7cc3f74c0848e6a8a4ee843aa7bf30c7ff0137d6"
+      "sha256": "0fcc6071a4d02466dffa26b08161d829e5b2c7718eafc66775f335691911d4ab"
     },
     {
       "name": "cf-finder-agent-0.1.7-linux-armv7.tar.gz",
-      "sha256": "d9b8ab2b99ef6a54e8900ed1a8a99114804bf212f61b37753c0a4bbd0cb67a9e"
+      "sha256": "440f521b0236deac9e47c0eb79a0d94474d4f0102b639681dec7fe5f00640919"
     },
     {
       "name": "cf-finder-agent-0.1.7.sha256",
-      "sha256": "ab776b51fcf03ee3206cbb256f240f06fabfb9ce7bc57073f7a57aa22c07861f"
+      "sha256": "a7a28d2a2e70b3e932f661a3ca74b61bd075e33937ebbc3d8389017e0105742a"
     }
   ]
 }
