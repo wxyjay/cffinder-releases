@@ -1,66 +1,66 @@
 {
   "project": "opd",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "packageRelease": "1",
   "channel": "stable",
-  "tag": "opd-v0.1.2-1",
-  "commit": "495b850cb86cdfc31a4a7d2e843491d98fd7ddc0",
+  "tag": "opd-v0.1.3-1",
+  "commit": "625a35665478a9dd76714fe8897dee6c8165d768",
   "assets": [
     {
-      "name": "cf-finder-opd-0.1.2-apk-aarch64.sha256",
-      "sha256": "b7c75abb671a944426aae542347585709a73fff6208453adcc8af0e548bb6731"
+      "name": "cf-finder-opd-0.1.3-apk-aarch64.sha256",
+      "sha256": "a46098ce0b5519139242982d83a6903bdcdcb751cbbdc3becd0be443257bd890"
     },
     {
-      "name": "cf-finder-opd-0.1.2-apk-amd64.sha256",
-      "sha256": "e2f3c92f56aeff82b92c12e9ebf01b10728e4c87288c221b2724ad4914933247"
+      "name": "cf-finder-opd-0.1.3-apk-amd64.sha256",
+      "sha256": "c570134f0823b4ed2656573abf53b2b2267d386eb84afb8c19ecf0deb11adc94"
     },
     {
-      "name": "cf-finder-opd-0.1.2-apk-luci.sha256",
-      "sha256": "def1108a534f5ad2499dd5c9fa4d75c6ff78bc1ccada8018f66f17af6eaf79c9"
+      "name": "cf-finder-opd-0.1.3-apk-luci.sha256",
+      "sha256": "bce6b80749f35539ff8a3f5edebcc41859613b1ef582ed0b629c898c71192172"
     },
     {
-      "name": "cf-finder-opd-0.1.2-ipk-aarch64.sha256",
-      "sha256": "0c2a8afa441052b7cbcac74f3384b751a69c0090d3ef0c5aa189757b48c55ff6"
+      "name": "cf-finder-opd-0.1.3-ipk-aarch64.sha256",
+      "sha256": "e2ae4c741e7acb4a9bf22e44d069c92ffc6bc5c087803a056d89c47c6cb09320"
     },
     {
-      "name": "cf-finder-opd-0.1.2-ipk-amd64.sha256",
-      "sha256": "c826bb98d807073ca3a1540e03706169da849ecdcbb01ed2d451033ceeafd9a0"
+      "name": "cf-finder-opd-0.1.3-ipk-amd64.sha256",
+      "sha256": "8ac2e31502e518263df3e84581be2b41c139c22e6247078c665531c49a910689"
     },
     {
-      "name": "cf-finder-opd-0.1.2-ipk-luci.sha256",
-      "sha256": "1e32a19fc7d1f16f7a8236d94b40003a9d16fa5cc32c53b33544b6e4daea7d19"
+      "name": "cf-finder-opd-0.1.3-ipk-luci.sha256",
+      "sha256": "a677b6a2b79c5135d7bc35a6f743d92efcafb2024244929f1a71bee00532ac8b"
     },
     {
-      "name": "cf-finder-opd-0.1.2-r1-aarch64.apk",
-      "sha256": "6bb44941583c195a971071cbe666a1ca219ed83336986db6590895e10c948bcb"
+      "name": "cf-finder-opd-0.1.3-r1-aarch64.apk",
+      "sha256": "77ca20e66958926704254cdec55c626d2443982153a23b986d92d69247ab1549"
     },
     {
-      "name": "cf-finder-opd-0.1.2-r1-amd64.apk",
-      "sha256": "df622694b57770ce13fd858c788fe91d88228d9cc56895418b3f543244fb4708"
+      "name": "cf-finder-opd-0.1.3-r1-amd64.apk",
+      "sha256": "127efc53d3ef88e6e01ed2427380c78bc65787c43fb0c349627630f045baffce"
     },
     {
-      "name": "cf-finder-opd_0.1.2-1_aarch64.ipk",
-      "sha256": "c9b9d6cc7e4c7c554cdba225fe03304b72e88250244309b66bf6805b8dadfce7"
+      "name": "cf-finder-opd_0.1.3-1_aarch64.ipk",
+      "sha256": "4599acd55ec9f04eb7f99fa50a66d560aacaf976bb3effb40bf4d2c893ea035f"
     },
     {
-      "name": "cf-finder-opd_0.1.2-1_amd64.ipk",
-      "sha256": "1bb2e2d764797f3abf9db865c6efaa6bfe223006fdbe5001ccfbb9cc686c3f9a"
+      "name": "cf-finder-opd_0.1.3-1_amd64.ipk",
+      "sha256": "3fdac591b00d6c9c942013c4252d4745207b109b65cd0d229d964be034429e04"
     },
     {
-      "name": "luci-app-cf-finder-opd-0.1.2-r1.apk",
-      "sha256": "ad638dd3a02c4522e2af85aa6956e1c770d15ddc1a66776de64594ce055d8dbb"
+      "name": "luci-app-cf-finder-opd-0.1.3-r1.apk",
+      "sha256": "033e762a7dbea685563dc2472a64ea944dc0ecba4c4d145f1d23c821e0306e47"
     },
     {
-      "name": "luci-app-cf-finder-opd_0.1.2-1_all.ipk",
-      "sha256": "135f30a560932b7ae40dbf1dd1abaa64e64334864432364756660f51d8fcf950"
+      "name": "luci-app-cf-finder-opd_0.1.3-1_all.ipk",
+      "sha256": "62c33d54a989e528a927eb0d446673b5a8a9f9bab1314438d89074935ccb3263"
     },
     {
-      "name": "luci-i18n-cf-finder-opd-zh-cn-0.1.2-r1.apk",
-      "sha256": "4743359f5c7c05c344d9de11e367db170b26c777364ffb7abc7a4e5cb45609ac"
+      "name": "luci-i18n-cf-finder-opd-zh-cn-0.1.3-r1.apk",
+      "sha256": "3210e6b2fde1176d604b0b496219361081c8e84ff2b05437c453e9b587b58a82"
     },
     {
-      "name": "luci-i18n-cf-finder-opd-zh-cn_0.1.2-1_all.ipk",
-      "sha256": "9e45ec9470d91b4ddbba1bc4715b2ae5db8d463a514e120bccf3b488f28b4dc6"
+      "name": "luci-i18n-cf-finder-opd-zh-cn_0.1.3-1_all.ipk",
+      "sha256": "987b1d542cbdaea0ecace2b2f63b68b814d2058e6c20a3768811115a44ad5237"
     }
   ]
 }
