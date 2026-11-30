@@ -6,18 +6,18 @@
     <description>CFFinder macOS stable updates</description>
     <language>en</language>
     <item>
-      <title>CFFinder 1.0 (26)</title>
-      <pubDate>Thu, 24 Sep 2026 16:46:36 +0000</pubDate>
-      <link>https://github.com/wxyjay/cffinder-releases/releases/tag/cffinder-app-v1.0-b26</link>
-      <description><![CDATA[CFFinder 1.0 Build 26 Beta 版修复了 Agent 的网络接口、磁盘数据集合无法显示的BUG。]]></description>
-      <sparkle:version>26</sparkle:version>
+      <title>CFFinder 1.0 (27)</title>
+      <pubDate>Mon, 30 Nov 2026 09:51:38 +0000</pubDate>
+      <link>https://github.com/wxyjay/cffinder-releases/releases/tag/cffinder-app-v1.0-b27</link>
+      <description><![CDATA[CFFinder 1.0 Build 27 Beta 版添加了 Agent 终端能力的支持，并支持显示 V1.1 版 Agent 运行指标数据，并增强了部分UI。]]></description>
+      <sparkle:version>27</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <enclosure
-        url="https://github.com/wxyjay/cffinder-releases/releases/download/cffinder-app-v1.0-b26/CFFinder-App-1.0-26-macos-universal.dmg"
-        length="20472832"
+        url="https://github.com/wxyjay/cffinder-releases/releases/download/cffinder-app-v1.0-b27/CFFinder-App-1.0-27-macos-universal.dmg"
+        length="22453248"
         type="application/octet-stream"
-        sparkle:edSignature="nmNcvmXoip4bJaK6K6kHsgTnkwdBKb+avcQR0+nGLkkEhOaI44tixFZbUfFZnLVwxmmjlhnyXRqI28MRjA76AA==" />
+        sparkle:edSignature="JJX44CJcxfLUNnVUwGtUZ7zgCY+QvXjR63pJUVh6DQGtCbbilv7RtEVdpJoX4YF12bOZyZ5EicM8O1NV+VimDg==" />
     </item>
   </channel>
 </rss>
