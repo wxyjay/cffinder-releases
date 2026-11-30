@@ -1,33 +1,33 @@
 {
   "project": "agent-go",
-  "version": "0.1.7",
+  "version": "0.1.8",
   "channel": "debug",
-  "tag": "agent-go-debug-v0.1.7",
-  "commit": "814f0a46f9134fe21ff3863b6c9a8eb5b8079320",
+  "tag": "agent-go-debug-v0.1.8",
+  "commit": "9d598639d21abbc59501a7ea350ee36a3af98b65",
   "assets": [
     {
-      "name": "cf-finder-agent-0.1.7-linux-aarch64.tar.gz",
-      "sha256": "7417cd1634516d100b3f8a4ad76afb1cfbc74aab33287c59e4e923ad9e69e45f"
+      "name": "cf-finder-agent-0.1.8-linux-aarch64.tar.gz",
+      "sha256": "2096d4b77c21ef0d77c8dc18681912c4f4745ec040706e20ac1f597676b41399"
     },
     {
-      "name": "cf-finder-agent-0.1.7-linux-alpine-aarch64.tar.gz",
-      "sha256": "53119c355c688535e4ef487e90664ce3b1806fde54b7d0bbf0ef2facb8328931"
+      "name": "cf-finder-agent-0.1.8-linux-alpine-aarch64.tar.gz",
+      "sha256": "8eafbc4507bed3e5c1b911260af28052937bfcb9e215fed5af20ac842e250789"
     },
     {
-      "name": "cf-finder-agent-0.1.7-linux-alpine-amd64.tar.gz",
-      "sha256": "aa6e219afc4c3be753145a75889e80be8c4867700c3fb53c033e109eeacbcaac"
+      "name": "cf-finder-agent-0.1.8-linux-alpine-amd64.tar.gz",
+      "sha256": "90dc6ff0cbd3c4917e4406cd056b2b7144bc50c0e2fb8605bf716cf13dff104c"
     },
     {
-      "name": "cf-finder-agent-0.1.7-linux-amd64.tar.gz",
-      "sha256": "0fcc6071a4d02466dffa26b08161d829e5b2c7718eafc66775f335691911d4ab"
+      "name": "cf-finder-agent-0.1.8-linux-amd64.tar.gz",
+      "sha256": "0770f64cfafa0d0edd379b941c96d55e8f27ed7069d298828a9bc84b0e2bb0f0"
     },
     {
-      "name": "cf-finder-agent-0.1.7-linux-armv7.tar.gz",
-      "sha256": "440f521b0236deac9e47c0eb79a0d94474d4f0102b639681dec7fe5f00640919"
+      "name": "cf-finder-agent-0.1.8-linux-armv7.tar.gz",
+      "sha256": "2709ba448934387425eedc7c61cd7708a18b4d5d2fa7753815973924adc1a923"
     },
     {
-      "name": "cf-finder-agent-0.1.7.sha256",
-      "sha256": "a7a28d2a2e70b3e932f661a3ca74b61bd075e33937ebbc3d8389017e0105742a"
+      "name": "cf-finder-agent-0.1.8.sha256",
+      "sha256": "8256fc977192a4f7357af9ac72200b53cff54b035fd8a517a4a76f9160cda768"
     }
   ]
 }
