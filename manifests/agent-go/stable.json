@@ -1,33 +1,33 @@
 {
   "project": "agent-go",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "channel": "stable",
-  "tag": "agent-go-v0.1.6",
-  "commit": "626ca6435f0a93a6c11bcd93e68e4799eb38e01d",
+  "tag": "agent-go-v0.1.7",
+  "commit": "b3b8f263983d162303d69c608eda80ee1d8e763f",
   "assets": [
     {
-      "name": "cf-finder-agent-0.1.6-linux-aarch64.tar.gz",
-      "sha256": "1b88a5fc7c4ad8c42cb72234e4f026d3f1e8601b87b4ad328f91e7a5b114465b"
+      "name": "cf-finder-agent-0.1.7-linux-aarch64.tar.gz",
+      "sha256": "5d195b0f0306c3d515c783f4ca09b6f21290de8665e1a044c855cc523715b08d"
     },
     {
-      "name": "cf-finder-agent-0.1.6-linux-alpine-aarch64.tar.gz",
-      "sha256": "c28df0b35abdfd6458519140ffff5e209b3d864193a47765bca3e0cc557ca97f"
+      "name": "cf-finder-agent-0.1.7-linux-alpine-aarch64.tar.gz",
+      "sha256": "c66a5c1ee59c35add7243749e266889a67eb367d86fe21174ef0e134d16403ce"
     },
     {
-      "name": "cf-finder-agent-0.1.6-linux-alpine-amd64.tar.gz",
-      "sha256": "11ea874b6a0fe5c0e831e652b246d5e99ffe4c0760bfcb4786fc0ba622eeb457"
+      "name": "cf-finder-agent-0.1.7-linux-alpine-amd64.tar.gz",
+      "sha256": "bee0ea27f42ce29fa5cd61cb4d6de4273d6583db8dac8e8162be5a5d8bebd352"
     },
     {
-      "name": "cf-finder-agent-0.1.6-linux-amd64.tar.gz",
-      "sha256": "62c0c8f2dcfc5063b0497e918e8b9b96e2172daa46be92702216e84b48ed4287"
+      "name": "cf-finder-agent-0.1.7-linux-amd64.tar.gz",
+      "sha256": "ff40dbb2d23bb7f41fe538a16c9d2301498594567eca29c24e7578993025d8ea"
     },
     {
-      "name": "cf-finder-agent-0.1.6-linux-armv7.tar.gz",
-      "sha256": "a0c0beba8eab10c03f71c998a99d64dcb67628b1b72c1c67cde50fc262bdbfec"
+      "name": "cf-finder-agent-0.1.7-linux-armv7.tar.gz",
+      "sha256": "ed7c1576688bb1bb884cac58c27085646282a296dc16380cec5b936187134bc8"
     },
     {
-      "name": "cf-finder-agent-0.1.6.sha256",
-      "sha256": "1dd25838257c99aa70100d59f8c28a2888cb111ef0b3186066119ad9a03ed22e"
+      "name": "cf-finder-agent-0.1.7.sha256",
+      "sha256": "9a66bea81566bf3bf739ba17432752f2c2a147e12412559c24c94027f65e8412"
     }
   ]
 }
