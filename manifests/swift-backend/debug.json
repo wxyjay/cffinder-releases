@@ -3,23 +3,23 @@
   "version": "0.2.0",
   "channel": "debug",
   "tag": "swift-backend-debug-v0.2.0",
-  "commit": "9f487335cde8ecf4fa77f8f217e63f4950adbea6",
+  "commit": "b98bab4f46eb9439288ec9f9406b22112b45beab",
   "assets": [
     {
       "name": "CFFinderSwiftBackend-0.2.0-linux-aarch64.sha256",
-      "sha256": "95db1a04f825a35ec54a5bf43b1421d5d5e5eab5b0552c14dce56f762f49899c"
+      "sha256": "e94b8edb5e3851bde98f1f53efce4a6c8c00507bd6cfb5f184fd9a25df3261c3"
     },
     {
       "name": "CFFinderSwiftBackend-0.2.0-linux-aarch64.tar.gz",
-      "sha256": "42662e978847f919beb9d5fb3eef16cc3b4a4cb23c6b47da64cea44c6d71e14a"
+      "sha256": "2a05480880f4c6cde074d737ba3bf1d63ea318e04e4de8bf5c0a57383487f444"
     },
     {
       "name": "CFFinderSwiftBackend-0.2.0-linux-amd64.sha256",
-      "sha256": "39478badf5ceddb496a12081e6b115c35d570018640d31f4d22523e9fa2e1b52"
+      "sha256": "cd37619e7398f0a110f9d4cd8bf81a2b49fa1b3d7f545d8746dcc3a18a94cd70"
     },
     {
       "name": "CFFinderSwiftBackend-0.2.0-linux-amd64.tar.gz",
-      "sha256": "dde6078bc8ec1ed2990a16cb26e5050a2fbf6b14477e82de4636581b212479df"
+      "sha256": "758a9502c5a53037e71f443ef76c7864d9a7dd8afc2e21df846eb2c6fcca2709"
     }
   ]
 }
